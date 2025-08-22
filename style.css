@@ -1,0 +1,992 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    border: 1px solid;
+    position: sticky;
+    top: 0%;
+    background-color:white;
+    z-index: 2;
+    
+
+}
+
+
+.child1{
+     font-size: 30px;
+     margin-top: 40px;
+     margin-left: 35px;
+     gap: 60px;
+}
+
+.child2 ul li{
+    display: inline;
+    padding: 0px 0px 0px;
+     position:relative ;
+     top: 45px;
+     font-size: 20px;
+     margin-left: 70px;
+     color: black;
+
+}
+
+.child2 ul li a{
+    text-decoration: none;
+    color: blue;
+     
+}
+.child2 ul li a:hover{
+    background-color:black ;
+    transform: scale(1.1);
+    border-radius: 20px;
+}
+.main{
+    height: 140vh;
+    width: 100%;
+    border: 1px solid;
+    top: 60px;
+    background-color: black; 
+    background-size: cover;
+    z-index: 1;
+}
+
+
+.kiran i{
+    position: relative;
+    top: 50px;
+    left: -50px ;
+    
+}
+.kiran h1{
+    font-size: 15px;
+    position: relative;
+    top: 35px;
+    left:-100px;
+    gap: 70px;
+}
+.gopi i{
+    position: relative;
+    top: 50px;
+    color: black;
+    left: -10px;
+}
+
+
+
+.gokul i{
+    position: relative;
+    top: 500px;
+}
+
+
+.dharun i{
+    position:relative;
+    /* left:300px; */
+    top: 50px;
+    border-radius: 20px;
+    width: 30px;
+    height: 20px;
+    background-size: cover;
+}
+.dharun i:hover{
+    transform: scale(1.1);
+    background-color:blue;
+}
+.j1 h1{
+    font-size: 12px;
+    left:-110px;
+    position: relative;
+    top: 10px;
+}
+.j1 h2{
+    font-size: 12px;
+    left: -20px;
+    position: relative;
+    top: -5px;
+}
+.js{
+    color: white;
+    position: relative;
+    font-size: 40px;
+    top: 110px;
+    left: 800px;
+    width: 30%;
+    word-spacing: 20px;
+    
+
+
+}
+.js h1{
+    font-size:30px ;
+    color: white;
+    word-spacing:20px ;
+    position: relative;
+    top: 15px;
+    left: 80px;
+    font-weight: -50px;
+     width: 40%;
+}
+.js h2{
+     
+    font-size: 20px;
+    border-radius: 30px;
+    position: relative;
+    color:white;
+    top: 30px;
+    width:40%;
+    left: 60px;
+    height: 30px;
+    z-index: 1;
+   text-align: center;
+}
+
+
+
+
+
+
+button{
+    
+    color: black;
+    font-size: 20px;
+    border-radius: 30px;
+    position: relative;
+    top: 25px;
+    width: 40px;
+    left: 100px;
+    height: 30px;
+    z-index: 1;
+}
+
+
+
+
+
+.cap{
+    
+    height: 140vh;
+    
+}
+.cap video{
+   width: 100%;
+    height: 100vh;
+    background-size: cover;
+    border: 1px solid;
+}
+
+video{
+    bottom: 30px;
+    width: 100%;
+    margin-top: -50px;
+    border: 1px solid;
+
+    
+
+}
+ 
+
+
+
+
+.page2{
+    height: 100vh;
+    width: 100%;
+    background-color: ghostwhite;
+    background-size: cover;
+
+
+}
+
+.js2{
+    
+    width: 25%;
+    height: 40%;
+    position: relative;
+    left: 70%;
+    top: 18%;
+        border-radius: 20px;
+}
+.js2 img{
+    
+ width: 100%;
+ height: 100%;
+    position: relative;
+    border-radius: 20px;
+    backdrop-filter: blur 5px;
+    background-color:lightgray;
+    top: -40px;
+
+}
+.page2 .js2:hover{
+    transform: scale(1.1);
+
+}
+.page2 .js3:hover{
+    transform: scale(1.1);
+
+}
+.page2 .js4:hover{
+    transform: scale(1.1);
+}
+
+.js3{
+    
+    width: 25%;
+    height:40%;
+    position: relative;
+    left: 35%;
+    top: -20%;
+        border-radius: 20px;
+}
+.js3 img{
+   
+    position: relative;
+   
+ width: 100%;
+ height: 100%;
+       border-radius: 20px;
+    background-color:lightslategray;
+    top: -40px;
+
+}
+.js4{
+    
+    width: 25%;
+    height: 40%;
+    position: relative;
+    top: -360px;
+}
+
+
+.js4 img{
+    height:100% ;
+    width: 100%;
+    position: relative;
+    border-radius: 20px;
+    left: 40px;
+    background-color: lightgray;
+    top: -40px;
+}
+.jeeva{
+    font-size: 50px;
+    position: relative;
+    top: -50%;
+    left: 380px;
+    width: 50%;
+    border: 1px soli;
+}
+.jeeva h2{
+    font-size: 30px;
+    position: relative;
+    top: -20px;
+    left: 50px;
+    width: 100%;
+    word-spacing: 10px;
+}
+.jeeva h1{
+    font-size: 20px;
+    color: black;
+    position: relative;
+    top: 30px;
+    left:50px;
+    word-spacing: 5px;
+    width: 50%;
+    
+
+}
+
+button{
+   
+    font-size: 20px;
+    position: relative;
+    width: 40%;
+    margin-left: 200px;
+   top: -20px;
+}
+
+
+
+.page3{
+    height: 150vh;
+    width: 100%;
+    background-color: white;
+    border: 1px solid;
+}
+.video1 video{
+    height: 150vh;
+    width: 100%;
+    position: relative;
+    top: 55px;
+   
+    
+}
+
+
+
+
+.cap1 {
+    width: 20%;
+    height: 50vh;
+    background-size: cover;
+    position: relative;
+    bottom: 800px;
+     left: 30px  ;
+    border-radius: 20px;
+    background-color: silver;
+}
+.cap1:hover{
+    transform: scale(1.1);
+}
+
+
+
+.ch1 h1{
+    color: black;
+    position: relative;
+    top: -230px;
+    left: 50px;
+    font-size: 25px;
+}
+.ch1 button{
+    position: relative;
+   background-color: white;
+   left: -120px;
+   top: -50px;
+}
+
+.cap1 img{
+    height: 250px;
+    width: 250px;
+    position: relative;
+    top: 50px;
+    left: 30px;
+}
+button h1{
+    position: relative;
+    top: -60px;
+    left: 65px;
+    
+}
+.cap2 {
+    width: 20%;
+    height: 50vh;
+    background-size: cover;
+    position: relative;
+   bottom: 122%;
+    left: 25%  ;
+    border-radius: 20px;
+    background-color: silver;
+}
+.cap2:hover{
+    transform: scale(1.1);
+}
+
+
+
+.ch2 h1{
+    color: black;
+    position: relative;
+    top: -230px;
+    left: 50px;
+    font-size: 25px;
+}
+.ch2 button{
+    position: relative;
+   background-color: white;
+   left: -120px;
+   top: -50px;
+}
+
+.cap2  img{
+    height: 250px;
+    width: 250px;
+    position: relative;
+    top: 50px;
+    left: 30px;
+}
+button h1{
+    position: relative;
+    top: -60px;
+    left: 65px;
+    font-size: 5px;
+    
+}
+.cap3 {
+    width: 20%;
+    height: 50vh;
+    background-size: cover;
+    position: relative;
+   bottom: 155%;
+   left: 50%;
+    border-radius: 20px;
+    background-color:silver;
+}
+.cap3:hover{
+    transform: scale(1.1);
+}
+
+
+
+.ch3 h1{
+    color: black;
+    position: relative;
+    top: -230px;
+    left: 50px;
+    font-size: 25px;
+}
+
+.cap3  img{
+    height: 250px;
+    width: 250px;
+    position: relative;
+    top: 50px;
+    right: -20px;
+}
+.ch3 button{
+    position: relative;
+   background-color: white;
+   left: -120px;
+   top: -50px;
+   
+}
+
+
+button h1{
+    position: relative;
+    top: -60px;
+    left: 65px;
+    font-size: 5px;
+    
+}
+.cap4 {
+    width: 20%;
+    height: 50vh;
+    background-size: cover;
+    position: relative;
+   left: 75%;
+   bottom: 189%;
+    border-radius: 20px;
+    background-color:silver;
+}
+.cap4:hover{
+    transform: scale(1.1);
+}
+
+
+
+.ch4 h1{
+    color: black;
+    position: relative;
+    top: -230px;
+    left: 20px;
+    font-size: 25px;
+}
+
+.cap4 img{
+    height: 250px;
+    width: 250px;
+    position: relative;
+    top: 50px;
+    left: 30px;
+}
+.ch4 button{
+    position: relative;
+   background-color: white;
+   left: -120px;
+   top: -50px;
+}
+
+
+
+
+
+button h1{
+    position: relative;
+    top: -60px;
+    left: 65px;
+    font-size: 5px;
+    
+}
+.tv {
+    
+    width: 30%;
+    height: 50%;
+    position: relative;
+    left: 55%;
+    top: -200%;
+}
+.tv img{
+    position: relative;
+    height: 90%;
+    width: 100%;
+    top: 50px;
+    left: 70px;
+   
+
+}
+
+.l1{
+    font-size: 60px;
+    position: relative;
+    top: -210%;
+    left: 100px;
+    width: 30%;
+    height: 90px;
+    
+}
+.l1 h1{
+    font-size: 20px;
+    position: relative;
+    gap: 30px;
+    left: 50px;
+    word-spacing: 10px;
+    top: 10px;
+}
+.l1 h2{
+    font-size: 19px;
+    position: relative;
+    top: 40px;
+    word-spacing: 10px;
+    left: 60px;
+}
+.l1 button{
+    font-size: 16px;
+    position: relative;
+    left: -20px;
+    width:75px;
+    top: -16px;
+}
+.l2 {
+    
+    position: relative;
+   bottom: 215%;
+    width: 35%;
+    height: 10%;
+   font-size: 50px;
+    left: 800px;
+    
+}
+.l2  h4{
+    
+    position: relative;
+    top: 10px;
+    width: 100%;
+    right: 35px;
+    font-weight: 200;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+
+
+
+
+.page4{
+    width: 100%;
+    height: 105vh;
+    background-color: black;
+    background-size: cover;
+    
+} 
+.page4 img{
+    position: relative;
+    
+    left: 100px;
+    top: 30px;
+    width: 1000px;
+    height:590px;
+}
+.jee1{
+    font-size: 80px;
+     position: relative;
+    left: 650px;
+    width: 45%;
+    color: white;
+    top: -400px;
+     height: 40%;
+
+}
+.jee1:hover{
+    transform: scale(1.1);
+}
+.jee2{
+    position: relative;
+    font-size: 30px;
+    font-weight: 200;
+    top: 20px;
+    left: 10px;
+    width: 40%;
+    word-spacing: 8px;
+}
+.jee2 h1{
+    font-size: 15px;
+    width: 150px;
+    position: relative;
+    top: 20px;
+}
+.jee2 button{
+    position: relative;
+    left: -90px;
+    top: -10px;
+    background-color: black;
+    color: white;
+    border: 2px solid;
+    
+}
+
+
+
+.page7{
+    height: 90vh;
+    width: 100%;
+    position: relative;
+
+}
+.con{
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    font-size: 30px;
+    flex-direction: row;
+    display: flex;
+    gap: 9%;
+    top: 20px;
+    justify-content: space-evenly;
+}
+.h1{
+    height: 60%;
+    width: 20%;
+    
+
+}
+.child1 h2{
+    position: relative;
+    font-size: 15px;
+    left: 50px;
+    flex-direction: column;
+    top: 30px;
+    padding: 15px 15px 15px;
+    
+
+}
+.child3{
+     position: relative;
+     top:5%;
+     width: 300%;
+     right: 30px;
+}
+.child3 h1{
+    position: relative;
+    font-size: 15px;
+    flex-direction: column;
+    top: 30px;
+    left: 15px;
+    padding: 15px 15px 15px;
+    
+}
+.child2{
+    position: relative;
+    top: 5%;
+    width: 150%;
+    right: 20px;
+
+}
+.child2 h1{
+    position: relative;
+    font-size: 15px;
+    left: 15%;
+    flex-direction: column;
+    top: 30px;
+    padding: 15px 15px 15px;
+    
+}
+.child4{
+    position: relative;
+    top: 5%;
+    right: 100px;
+    
+
+}
+.child4 h1{
+    position: relative;
+    font-size: 15px;
+    left: 90px;
+    flex-direction: column;
+    top: 30px;
+    padding: 15px 15px 15px;
+    
+}
+.child5{
+    position: relative;
+    top: 5%;
+    width: 350%;
+    right: 150px;
+
+}
+.child5 h1{
+    position: relative;
+    font-size: 15px;
+    left: 30px;
+    flex-direction: column;
+    top: 30px;
+    padding: 15px 15px 15px;
+    
+}
+/*.t6{
+    position: relative;
+    border: 1px solid;
+    height: 25% ;
+    left: -100%;
+    top: 85%;
+    width: 90px;
+
+}*/
+.t1{
+    position: relative;
+    font-size: 20px;
+    left: -60%;
+   border: 1px solid;
+   height: 30%;
+
+} 
+
+/*.t4{
+    position: relative;
+    width: 40%;
+    left:-130%;
+    border: 1px solid;
+    height: 30%;
+    top: 50%;
+
+    
+}*/
+/* .t2{
+    position: relative;
+    display: inline;
+    font-size: 20px;
+    left: -100%;
+   width: 100%;
+    height: 30%;
+    top: 80%;
+    border: 1px solid;
+
+} */
+
+@media (max-width:420px){
+    .nav{
+
+       top: -70%;
+    }
+    .main{
+       height: 60vh;
+       position: relative;
+       background-color: black;
+       background-size: cover;
+       top: -30px;
+
+    }
+    .child1{
+        position: relative;
+        left: -20px;
+        font-size: 20px;
+    }
+    
+  .child2 ul li {
+    display: none;
+  }
+  .kiran h1{
+    display: none;
+  }  
+  .kiran i{
+    position: relative;
+    right: 60px;
+    top: 50px;
+  }
+  
+  .dharun i{
+    margin-left: 40px;
+  }
+  .cap{
+   display: block;
+   position: relative;
+   
+  }
+  
+  .cap video {
+    position: relative;
+    height: 50%;
+    top: -10%;
+    background-size: cover;
+    
+    
+  }
+  .js {
+    color: red;
+    position: relative;
+    left: 7%;
+    display: inline;
+    top: 40px;
+    font-size: 25px;
+    gap: 5px;   
+    text-decoration: solid;
+    
+  }
+  .j1 h1{
+    position: relative;
+    right: 80%;
+  }
+  .js h1{
+    display: none;
+  }
+  .js h2{
+    position: relative;
+    top: 75%;
+    display: none;
+  }
+  .js button{
+    position: relative;
+    top: 80%;
+    left: 0%;
+   width: 30%;
+  }
+.page2{
+    position: relative;
+    height: 70vh;
+    
+}
+.js2 img{
+    position: relative;
+    display: inline;
+    top: -45%;
+    height: 70%;
+    
+    
+}
+.js3 img{
+    position: relative;
+    display: inline;
+    top: -50%;
+    height: 70%;
+}
+.js4 img{
+    position: relative;
+    display: inline;
+    top: -60%;
+    left: 20px;
+    height: 70%;
+    
+}
+.jeeva h2{
+    position: relative;
+    font-size: 30px;
+    left: -360px;
+    top: -200px;
+    width: 160%;
+
+}
+.js2 img:hover{
+    transform: scale(1.1);
+
+}
+.jeeva h1{
+    position: relative;
+    font-size: 20px;
+    left: -290px;
+    top: -150px;
+}
+.jeeva button{
+    position: relative;
+    left: -520px;
+    top: -140px;
+    width: 90%;
+    height: 30px;
+    font-size: 15px;
+
+}
+
+
+
+
+
+
+  .page4{
+    position: relative;
+    height: 90vh;
+   
+  }
+  .page4 img{
+    position: relative;
+    left: -30%;
+    top: 10%;
+    
+    
+  }
+  .jee1{
+    position: relative;
+    color: blue;
+    font-size: 27px;
+    left: 200px;
+    top: -70%;
+    display: inline;
+
+  }
+  .jee2 h1{
+    display: none;
+   
+  }
+  .jee2 h2{
+    position: relative;
+    font-size: 25px;
+    top: 500px;
+    color: lightblue;
+    left: -170px;
+    display: inline;
+  }
+  .jee2 button{
+    position: relative;
+    color:yellow;
+    top: 450px;
+   left: -220px;
+    border: 1px solid white;
+    width: 80px;
+  }
+  .page7{
+    position: relative;
+
+  }
+  .con{
+    position: relative;
+    border: 1px solid blue;
+  }
+   .child1  h2{
+    position: relative;
+    left: 15px;
+   
+  }
+  .child2{
+    display: none;
+  }
+  .child2 h1{
+    display: none   ;
+  }
+  .child4{
+    display: none;
+  }
+  .child5{
+    position: relative;
+    left: 30px;
+    font-size: 20px;
+  }
+  .child5 h1{
+    position: relative;
+    left: 1px;
+  }
+}
